@@ -38,4 +38,3 @@ profile, skills and projects.
 ## Conclusion
 Documentation makes software easier to understand,
 use, maintain and share.
-
